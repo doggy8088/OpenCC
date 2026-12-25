@@ -234,7 +234,7 @@ public class OpenCCTests
     [InlineData("Web 平台库", "Web 平台函式庫")]
     [InlineData("for 循环和while 循环", "for 迴圈和while 迴圈")]
     [InlineData("控制台打印日志", "輸出到 Console記錄")]
-    [InlineData("元数据 API", "Metadata API")]
+    [InlineData("元数据 API", "中繼資料 API")]
     [InlineData("类（ Class ）加载器", "類別（ Class ）載入器")]
     public void Converter_CnToTw2_ConvertsEnglishMixedTaiwanTechTerms(string source, string expected)
     {
