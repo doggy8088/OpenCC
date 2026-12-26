@@ -312,7 +312,7 @@ public class OpenCCTests
 
     [Theory]
     [InlineData("默认用户界面支持数据库和网络请求。", "預設使用者介面支援資料庫和網路請求。")]
-    [InlineData("命令行工具加载配置文件。", "命令列工具載入組態檔。")]
+    [InlineData("命令行工具加载配置文件。", "命令列工具載入設定檔。")]
     [InlineData("创建软件项目目录和项目设置。", "建立軟體專案目錄和專案設定。")]
     [InlineData("调试器显示调用堆栈和断点。", "偵錯工具顯示呼叫堆疊和中斷點。")]
     [InlineData("程序员重构代码库并发布版本。", "程式設計師重構程式碼庫並發布版本。")]
@@ -322,7 +322,7 @@ public class OpenCCTests
     [InlineData("API 返回默认值和错误消息。", "API 返回預設值和錯誤訊息。")]
     [InlineData("在 while 循环中调用函数。", "在 while 迴圈中呼叫函式。")]
     [InlineData("for 循环处理数组和字符串。", "for 迴圈處理陣列和字串。")]
-    [InlineData("配置文件位于项目目录。", "組態檔位於專案目錄。")]
+    [InlineData("配置文件位于项目目录。", "設定檔位於專案目錄。")]
     [InlineData("命令行工具输出调试信息。", "命令列工具輸出除錯資訊。")]
     [InlineData("代码审查发现内存泄漏。", "程式碼審查發現記憶體洩漏。")]
     public void Converter_CnToTw2_ConvertsSentenceLevelTaiwanTechTerms(string source, string expected)
