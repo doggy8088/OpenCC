@@ -40,12 +40,12 @@ internal static class LocaleData
     internal static readonly DictGroup FromTw2 = DictGroup.FromStrings(DictData.TWVariantsRev, DictData.TWPhrasesCustomRev, TWPhrasesCustomAdditionsRev, DictData.TW2TaiRev);
     // The same words as tw2: both write 軟體 and 程式碼.
     internal static readonly DictGroup FromTw2g = FromTw2;
-    internal static readonly DictGroup FromTwp = DictGroup.FromStrings(DictData.TWVariantsRev, DictData.TWVariantsRevPhrases, DictData.TWPhrasesRev);
+    internal static readonly DictGroup FromTwp = DictGroup.FromStrings(DictData.TWVariantsRev, DictData.TWVariantsRevPhrases, DictData.TWPhrasesRev, TaiwanQuality.TWP_REV);
     internal static readonly DictGroup FromJp = DictGroup.FromStrings(DictData.JPVariantsRev, DictData.JPShinjitaiCharacters, DictData.JPShinjitaiPhrases);
 
-    internal static readonly DictGroup ToCn = DictGroup.FromStrings(DictData.TSCharacters, DictData.TSPhrases);
+    internal static readonly DictGroup ToCn = DictGroup.FromStrings(DictData.TSCharacters, DictData.TSPhrases, TaiwanQuality.TO_CN);
     internal static readonly DictGroup ToHk = DictGroup.FromStrings(DictData.HKVariants);
-    internal static readonly DictGroup ToTw = DictGroup.FromStrings(DictData.TWVariants);
+    internal static readonly DictGroup ToTw = DictGroup.FromStrings(DictData.TWVariants, TaiwanQuality.TW);
     internal static readonly DictGroup ToTw2 = DictGroup.FromStrings(DictData.TWVariants, DictData.TWPhrasesCustom, TWPhrasesCustomAdditions, DictData.TW2Tai, TaiwanQuality.TW2);
     // tw2 for general documents: later entries override the tw2 ones.
     internal static readonly DictGroup ToTw2g = DictGroup.FromStrings(DictData.TWVariants, DictData.TWPhrasesCustom, TWPhrasesCustomAdditions, DictData.TW2Tai, TaiwanQuality.TW2, TaiwanQuality.TW2G);

@@ -18,6 +18,12 @@ public class TaiwanQualityTests
     [InlineData("tw2", "t", "開發者的開發環境與競品", "開發者的開發環境與競品")]
     [InlineData("tw2", "hk", "開發者的開發環境與競品", "開發者的開發環境與競品")]
     [InlineData("twp", "t", "類別範本", "類模板")]
+    [InlineData("twp", "cn", "發布林姓男子照片，部分布林區塊，流螢光影", "发布林姓男子照片，部分布尔区块，流萤光影")]
+    [InlineData("twp", "cn", "發布林口區公告，開發布林運算", "发布林口区公告，开发布尔运算")]
+    [InlineData("hk", "cn", "螢光筆", "荧光笔")]
+    [InlineData("tw", "cn", "螢光筆與螢幕，空氣污染，發布", "荧光笔与荧幕，空气污染，发布")]
+    [InlineData("twp", "cn", "宣布林口區動工，螢光筆", "宣布林口区动工，荧光笔")]
+    [InlineData("tw2", "cn", "雇主與濕氣，攀岩，虱目魚", "雇主与湿气，攀岩，虱目鱼")]
     [InlineData("jp", "t", "侠と蝉、反乱を放棄、遥かな猪", "俠と蟬、叛亂を拋棄、遙かな豬")]
     public void Converter_OtherSources_LeaveNoSimplifiedCharacters(
         string from, string to, string source, string expected) =>
