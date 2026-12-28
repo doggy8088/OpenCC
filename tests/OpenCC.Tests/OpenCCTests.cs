@@ -209,6 +209,8 @@ public class OpenCCTests
     [InlineData("檔案描述子和函式呼叫", "文件描述符和函数调用")]
     [InlineData("算繪管線和記憶體配置", "渲染管线和内存分配")]
     [InlineData("網路堆疊和網路介面卡", "网络栈和网络适配器")]
+    [InlineData("LLM 模型", "LLM 模型")]
+    [InlineData("單體應用", "单体应用")]
     public void Converter_Tw2ToCn_ConvertsTaiwanTechPhrasesBackToSimplified(string source, string expected)
     {
         var converter = OpenCC.Converter("tw2", "cn");
