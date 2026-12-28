@@ -132,6 +132,7 @@ public static class OpenCC
             public static DictGroup Hk => LocaleData.FromHk;
             public static DictGroup Tw => LocaleData.FromTw;
             public static DictGroup Tw2 => LocaleData.FromTw2;
+            public static DictGroup Tw2g => LocaleData.FromTw2g;
             public static DictGroup Twp => LocaleData.FromTwp;
             public static DictGroup Jp => LocaleData.FromJp;
         }
@@ -142,6 +143,7 @@ public static class OpenCC
             public static DictGroup Hk => LocaleData.ToHk;
             public static DictGroup Tw => LocaleData.ToTw;
             public static DictGroup Tw2 => LocaleData.ToTw2;
+            public static DictGroup Tw2g => LocaleData.ToTw2g;
             public static DictGroup Twp => LocaleData.ToTwp;
             public static DictGroup Jp => LocaleData.ToJp;
         }

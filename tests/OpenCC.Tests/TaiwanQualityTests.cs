@@ -11,7 +11,7 @@ public class TaiwanQualityTests
 
     [Fact]
     public void Fixture_CoversEveryTraditionalRoute() =>
-        Assert.Equal(["t", "tw", "hk", "tw2", "twp"],
+        Assert.Equal(["t", "tw", "hk", "tw2", "twp", "tw2g"],
             File.ReadLines(Fixture()).Select(line => line.Split('\t')[0]).Distinct());
 
     [Theory]
@@ -29,6 +29,7 @@ public class TaiwanQualityTests
     [InlineData("hk")]
     [InlineData("tw2")]
     [InlineData("twp")]
+    [InlineData("tw2g")]
     public void Converter_TaiwanQuality_IsConsistentAndIdempotent(string route)
     {
         var convert = OpenCC.Converter(new ConverterOptions("cn", route));
@@ -38,7 +39,7 @@ public class TaiwanQualityTests
             if (parts[0] != route) continue;
             Assert.Equal(parts[2], convert(parts[1]));
             Assert.Equal(parts[2], convert(parts[2]));
-            if (route is not ("tw2" or "twp")) continue;
+            if (route is not ("tw2" or "twp" or "tw2g")) continue;
             Assert.DoesNotContain("賬", parts[2]);
             Assert.DoesNotContain("羣", parts[2]);
         }

@@ -8,7 +8,7 @@
 | --- | --- |
 | [basic-conversion](basic-conversion/) | 最基本的簡體中文轉臺灣繁體中文，示範 `OpenCC.Converter("cn", "tw2")`。 |
 | [no-phrase-conversion](no-phrase-conversion/) | 只做簡繁字形轉換，不套用臺灣/香港詞彙轉換，適合要保留原文用詞的場景。 |
-| [locale-differences](locale-differences/) | 比較 `t`、`tw`、`tw2`、`twp`、`hk`、`jp` 等詞庫的特性。 |
+| [locale-differences](locale-differences/) | 比較 `t`、`tw`、`tw2`、`tw2g`、`twp`、`hk`、`jp` 等詞庫的特性。 |
 | [custom-dictionary](custom-dictionary/) | 使用自訂詞典、轉換順序與最長匹配規則。 |
 | [html-conversion](html-conversion/) | 轉換 XML/HTML 片段文字、`lang` 屬性與可還原流程。 |
 

@@ -16,6 +16,7 @@ internal static class LocalePresets
             ["hk"] = LocaleData.ToHk,
             ["tw"] = LocaleData.ToTw,
             ["tw2"] = LocaleData.ToTw2,
+            ["tw2g"] = LocaleData.ToTw2g,
             ["twp"] = LocaleData.ToTwp,
             ["jp"] = LocaleData.ToJp,
         });
@@ -26,6 +27,7 @@ internal static class LocalePresets
             ["hk"] = LocaleData.FromHk,
             ["tw"] = LocaleData.FromTw,
             ["tw2"] = LocaleData.FromTw2,
+            ["tw2g"] = LocaleData.FromTw2g,
             ["twp"] = LocaleData.FromTwp,
             ["jp"] = LocaleData.FromJp,
         },
