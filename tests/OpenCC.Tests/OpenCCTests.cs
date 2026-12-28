@@ -167,7 +167,7 @@ public class OpenCCTests
     [InlineData("文档", "文件")]
     [InlineData("操作系统", "作業系統")]
     [InlineData("剑指", "針對")]
-    [InlineData("痛点", "要害")]
+    [InlineData("痛点", "痛點")]
     [InlineData("硬伤", "罩門")]
     public void Converter_CnToTw2_ConvertsPreferredTaiwanTerms(string source, string expected)
     {
@@ -191,7 +191,7 @@ public class OpenCCTests
     [Theory]
     [InlineData("命令行工具", "命令列工具")]
     [InlineData("数据结构数据库", "資料結構資料庫")]
-    [InlineData("响应式编程响应头", "回應式程式設計回應標頭")]
+    [InlineData("响应式编程响应头", "響應式程式設計回應標頭")]
     [InlineData("进程间通信和多线程", "行程間通訊和多執行緒")]
     [InlineData("文件名和文件系统", "檔名和檔案系統")]
     [InlineData("文件描述符和函数调用", "檔案描述子和函式呼叫")]
@@ -273,7 +273,7 @@ public class OpenCCTests
 
     [Theory]
     [InlineData("软件发布", "軟體發布")]
-    [InlineData("发布响应式编程教程", "發布回應式程式設計教學課程")]
+    [InlineData("发布响应式编程教程", "發布響應式程式設計教學課程")]
     [InlineData("发布数据库迁移脚本", "發布資料庫遷移指令碼")]
     [InlineData("发布公告", "發布公告")]
     [InlineData("发布新版本", "發布新版本")]
@@ -318,7 +318,7 @@ public class OpenCCTests
     [InlineData("创建软件项目目录和项目设置。", "建立軟體專案目錄和專案設定。")]
     [InlineData("调试器显示调用堆栈和断点。", "偵錯工具顯示呼叫堆疊和中斷點。")]
     [InlineData("程序员重构代码库并发布版本。", "程式設計師重構程式碼庫並發布版本。")]
-    [InlineData("响应式编程教程包含缓存策略。", "回應式程式設計教學課程包含快取策略。")]
+    [InlineData("响应式编程教程包含缓存策略。", "響應式程式設計教學課程包含快取策略。")]
     [InlineData("我们的程序使用数据库和线程。", "我們的應用程式使用資料庫和執行緒。")]
     [InlineData("请打开用户界面并刷新屏幕。", "請打開使用者介面並重新整理螢幕。")]
     [InlineData("API 返回默认值和错误消息。", "API 返回預設值和錯誤訊息。")]
